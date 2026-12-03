@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f5f6;
+    color: #27272a;
+    line-height: 1.75;
+    padding: 28px 16px;
+}
+
+.page-wrap {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+.top-banner {
+    background-color: #881337;
+    color: #ffffff;
+    padding: 32px 22px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.16);
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.top-banner h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.student-info {
+    color: #ffe4e6;
+    font-size: 1rem;
+    margin-bottom: 18px;
+}
+
+button {
+    background-color: #fbbf24;
+    color: #18181b;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f59e0b;
+}
+
+#hishamMsg {
+    margin-top: 14px;
+    font-size: 1.08rem;
+    font-weight: bold;
+    color: #fef08a;
+}
+
+.card-item {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-top: 4px solid #881337;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-item h2 {
+    color: #881337;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.card-item p {
+    font-size: 1.05rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 14px;
+}
+
+.bottom-bar {
+    text-align: center;
+    color: #71717a;
+    font-size: 0.9rem;
+    margin-top: 24px;
+}
